@@ -9,7 +9,7 @@ function deepClone(original) {
   if (Array.isArray(original)) {
     const newArray = [];
     for (let i = 0; i < original.length; i++) {
-      newArray.push(deepClone(original[i]));
+      newArray =  [...newArray, deepClone(original[i])];
     }
     return newArray;
   }
